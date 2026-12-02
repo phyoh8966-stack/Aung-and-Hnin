@@ -2,34 +2,36 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aung-and-hnin.vercel.app"),
-  title: "Aung & Hnin - Wedding Invitation",
-  description: "We invite you to celebrate our wedding with us!",
+  metadataBase: new URL("https://aung-moe-hein-and-hnin-khet-cho.vercel.app"),
+  title: "Aung Moe Hein & Hnin Khet Cho - Wedding Invitation",
+  description:
+    "စုလျားရစ်ပတ်ထိမ်းမြားမင်္ဂလာဖိတ်ကြားလွှာ — မောင်အောင်မိုးဟိန်း နှင့် မနှင်းခက်ချို (၇.၁၂.၂၀၂၆၊ နန်းထိုက်သူ ဟိုတယ်၊ မကွေးမြို့)",
   openGraph: {
-    title: "Aung & Hnin - Wedding Invitation",
-    description: "We invite you to celebrate our wedding with us!",
-    url: "https://aung-and-hnin.vercel.app",
-    siteName: "Aung & Hnin Wedding",
+    title: "Aung Moe Hein & Hnin Khet Cho - Wedding Invitation",
+    description:
+      "စုလျားရစ်ပတ်ထိမ်းမြားမင်္ဂလာဖိတ်ကြားလွှာ — မောင်အောင်မိုးဟိန်း နှင့် မနှင်းခက်ချို (၇.၁၂.၂၀၂၆၊ နန်းထိုက်သူ ဟိုတယ်၊ မကွေးမြို့)",
+    url: "https://aung-moe-hein-and-hnin-khet-cho.vercel.app",
+    siteName: "Aung Moe Hein & Hnin Khet Cho Wedding",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Wedding Invitation",
+        alt: "Aung Moe Hein & Hnin Khet Cho Wedding Invitation",
       },
     ],
-    locale: "en_US",
+    locale: "my_MM",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Phyo & Eaint - Wedding Invitation",
-    description: "We invite you to celebrate our wedding with us!",
+    title: "Aung Moe Hein & Hnin Khet Cho - Wedding Invitation",
+    description:
+      "စုလျားရစ်ပတ်ထိမ်းမြားမင်္ဂလာဖိတ်ကြားလွှာ — မောင်အောင်မိုးဟိန်း နှင့် မနှင်းခက်ချို",
     images: ["/og-image.jpg"],
   },
 };
 
-// 👈 အောက်ပါ default export function ပျောက်နေ၍ Error တက်နေခြင်း ဖြစ်ပါသည်
 export default function RootLayout({
   children,
 }: {
