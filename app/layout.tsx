@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://phyo-and-eaint.vercel.app"),
-  title: "Phyo & Eaint - Wedding Invitation",
+  metadataBase: new URL("https://aung-and-hnin.vercel.app"),
+  title: "Aung & Hnin - Wedding Invitation",
   description: "We invite you to celebrate our wedding with us!",
   openGraph: {
-    title: "Phyo & Eaint - Wedding Invitation",
+    title: "Aung & Hnin - Wedding Invitation",
     description: "We invite you to celebrate our wedding with us!",
-    url: "https://phyo-and-eaint.vercel.app",
-    siteName: "Phyo & Eaint Wedding",
+    url: "https://aung-and-hnin.vercel.app",
+    siteName: "Aung & Hnin Wedding",
     images: [
       {
         url: "/og-image.jpg",
