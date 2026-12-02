@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: "Aung Moe Hein & Hnin Khet Cho Wedding",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "https://aung-moe-hein-and-hnin-khet-cho.vercel.app/og-image.jpg?v=2",
         width: 1200,
         height: 630,
         alt: "Aung Moe Hein & Hnin Khet Cho Wedding Invitation",
