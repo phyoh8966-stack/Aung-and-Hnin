@@ -2,13 +2,14 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowUpRight, MapPin, Heart, Gift } from "lucide-react";
+import { ArrowUpRight, MapPin, Gift } from "lucide-react";
 
-const venueName = "Inya Lake Hotel";
-const venueAddress = "No. 37, Kaba Aye Pagoda Road, Mayangone Township, Yangon, Myanmar";
-const mapQuery = encodeURIComponent(`${venueName}, ${venueAddress}`);
-const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
-const embedUrl = `https://maps.google.com/maps?q=${mapQuery}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+const venueName = "နန်းထိုက်သူ ဟိုတယ် (Nan Htike Thu Hotel)";
+const venueAddress = "ကမ်းနားလမ်း၊ မကွေးမြို့ (Kannar Road, Magway)";
+const directionsUrl = "https://maps.app.goo.gl/oNYVoDF7AGHp6rd2A";
+const embedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(
+  "Nan Htike Thu Hotel, Kannar Road, Magway"
+)}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
 
 export default function Venue() {
   return (
@@ -25,7 +26,7 @@ export default function Venue() {
             Find your way
           </p>
           <h2 className="font-display mt-3 text-4xl font-light leading-tight sm:text-5xl md:text-6xl text-stone-900">
-            Meet us in<br />Yangon
+            Meet us in<br />Magway
           </h2>
           <div className="mt-7 flex items-start gap-3 text-stone-700">
             <MapPin size={18} className="mt-1 shrink-0 text-[#B08C4A]" />
@@ -66,7 +67,7 @@ export default function Venue() {
         </motion.div>
       </div>
 
-      {/* RSVP and KPay QR Section */}
+      {/* Wedding Gift (KBZPay QR Only) */}
       <motion.div
         initial={{ opacity: 0, y: 25 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -76,47 +77,15 @@ export default function Venue() {
       >
         <div className="text-center mb-10">
           <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#B08C4A]">
-            RSVP & Wedding Gift
+            Wedding Gift
           </p>
           <h3 className="font-display text-2xl sm:text-3xl font-normal text-stone-800 mt-1">
-            တက်ရောက်မှုနှင့် မင်္ဂလာလက်ဖွဲ့
+            မင်္ဂလာလက်ဖွဲ့ ပေးပို့ရန်
           </h3>
           <div className="w-12 h-[1px] bg-[#B08C4A]/60 mx-auto mt-3"></div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-3xl mx-auto">
-          
-          {/* RSVP Card */}
-          <div className="flex flex-col items-center justify-between rounded-2xl bg-[#FCFAF6] p-7 text-center shadow-md border border-[#E3D9CD] transition-all hover:shadow-lg">
-            <div className="w-full">
-              <div className="flex items-center justify-center gap-2 text-[#B08C4A] mb-2">
-                <Heart size={16} className="fill-[#B08C4A]/20" />
-                <span className="text-[11px] font-bold tracking-[0.18em] uppercase">RSVP</span>
-              </div>
-              <h4 className="font-semibold text-lg text-stone-800">
-                တက်ရောက်မှု အတည်ပြုရန်
-              </h4>
-              <p className="text-xs text-stone-500 mt-1">
-                Scan QR to fill attendance form
-              </p>
-            </div>
-
-            <div className="my-6 p-3 bg-white rounded-xl shadow-sm border border-stone-200 flex items-center justify-center min-h-[260px] w-full max-w-[240px]">
-              <Image
-                src="/qr-rsvp.png"
-                alt="RSVP QR Code"
-                width={180}
-                height={180}
-                className="w-44 h-44 object-contain rounded-lg"
-              />
-            </div>
-
-            <span className="text-xs text-stone-600 bg-[#F1EAE3] px-4 py-2 rounded-full font-medium">
-              ဖုန်းကင်မရာဖြင့် Scan ဖတ်နိုင်ပါသည်
-            </span>
-          </div>
-
-          {/* KPay Card */}
+        <div className="max-w-sm mx-auto">
           <div className="flex flex-col items-center justify-between rounded-2xl bg-[#FCFAF6] p-7 text-center shadow-md border border-[#E3D9CD] transition-all hover:shadow-lg">
             <div className="w-full">
               <div className="flex items-center justify-center gap-2 text-[#005BAC] mb-2">
@@ -127,16 +96,17 @@ export default function Venue() {
                 မင်္ဂလာလက်ဖွဲ့
               </h4>
               <p className="text-xs text-stone-500 mt-1">
-                MA EAINT SHWE PHYU (KBZPay)
+                Cho Sandar Kyaw (KBZPay)
               </p>
             </div>
 
             <div className="my-6 p-2 bg-white rounded-xl shadow-sm border border-stone-200 flex items-center justify-center min-h-[260px] w-full max-w-[240px]">
               <Image
-                src="/kpay-qr.png"
+                src="/kpay-qr.jpg"
                 alt="KBZPay QR Code"
                 width={200}
                 height={300}
+                loading="eager"
                 className="w-44 h-auto max-h-[250px] object-contain rounded-lg"
               />
             </div>
@@ -145,7 +115,6 @@ export default function Venue() {
               မင်္ဂလာလက်ဖွဲ့ မေတ္တာလက်ဆောင် ပေးပို့ရန်
             </span>
           </div>
-
         </div>
       </motion.div>
     </section>

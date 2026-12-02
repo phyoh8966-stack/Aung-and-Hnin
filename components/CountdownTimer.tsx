@@ -5,6 +5,8 @@ import { motion } from "framer-motion";
 
 type CountdownParts = { days: number; hours: number; minutes: number; seconds: number };
 
+const TARGET_DATE = "2026-12-07T08:00:00";
+
 function getTimeLeft(target: string): CountdownParts {
   const difference = Math.max(0, new Date(target).getTime() - Date.now());
   return {
@@ -15,15 +17,16 @@ function getTimeLeft(target: string): CountdownParts {
   };
 }
 
-export default function CountdownTimer({ date }: { date: string }) {
+export default function CountdownTimer({ date }: { date?: string }) {
   const [timeLeft, setTimeLeft] = useState<CountdownParts | null>(null);
+  const activeDate = TARGET_DATE;
 
   useEffect(() => {
-    const update = () => setTimeLeft(getTimeLeft(date));
+    const update = () => setTimeLeft(getTimeLeft(activeDate));
     update();
     const interval = window.setInterval(update, 1000);
     return () => window.clearInterval(interval);
-  }, [date]);
+  }, [activeDate]);
 
   const units: { label: string; value: number }[] = [
     { label: "Days", value: timeLeft?.days ?? 0 },

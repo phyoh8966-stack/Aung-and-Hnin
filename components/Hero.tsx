@@ -6,7 +6,7 @@ import { ArrowDown, MapPin } from "lucide-react";
 import confetti from "canvas-confetti";
 import CountdownTimer from "@/components/CountdownTimer";
 
-const weddingDate = "2026-11-28T14:00:00+06:30";
+const weddingDate = "2026-12-07T08:00:00+06:30";
 
 interface HeroProps {
   onOpenInvitation?: () => void;
@@ -24,7 +24,7 @@ export default function Hero({ onOpenInvitation, isOpen }: HeroProps) {
     []
   );
 
-function celebrate() {
+  function celebrate() {
     confetti({
       particleCount: 90,
       spread: 65,
@@ -34,7 +34,6 @@ function celebrate() {
 
     const audio = document.getElementById("bg-audio") as HTMLAudioElement | null;
     if (audio) {
-      // 👈 Intro ကျော်ရန် ဤနေရာတွင် စက္ကန့်သတ်မှတ်ပါ (ဥပမာ ၁၅ စက္ကန့်မှ စဖွင့်ရန်) 
       audio.play().catch((err) => console.log("Play error:", err));
     }
 
@@ -81,7 +80,7 @@ function celebrate() {
           transition={{ duration: 1, delay: 0.15 }}
           className="font-display mt-5 text-[3.8rem] font-light leading-[0.83] tracking-[-0.06em] sm:mt-7 sm:text-8xl md:text-9xl"
         >
-          Phyo <span className="block py-3 text-[2rem] italic text-[#D4AF37] sm:text-4xl">&</span> Eaint
+          Aung <span className="block py-3 text-[2rem] italic text-[#D4AF37] sm:text-4xl">&</span> Hnin
         </motion.h1>
         <motion.p
           initial={{ opacity: 0 }}
@@ -95,12 +94,12 @@ function celebrate() {
         </motion.p>
         <div className="mt-6 flex items-center gap-2 text-sm text-white/80 sm:mt-9">
           <MapPin size={14} strokeWidth={1.5} className="text-[#D4AF37]" />
-          <span>Yangon, Myanmar</span>
+          <span>MAGWAY, Myanmar</span>
         </div>
         <div className="my-5 h-px w-12 bg-[#D4AF37]/70 sm:my-8" />
 
         <p className="mb-3 text-[10px] uppercase tracking-[0.24em] text-white/70 sm:mb-5">
-          Saturday · 28 November · 2026 · 2:00 PM - 4:00 PM
+          Monday · 7 December · 2026 · 8:00 AM - 12:00 PM
         </p>
 
         <CountdownTimer date={weddingDate} />
